@@ -11,3 +11,4 @@ window.GAMIFYR_GAMES = [
     accent: 'purple'
   }
 ];
+
