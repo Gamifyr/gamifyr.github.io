@@ -183,6 +183,17 @@
         padding: 22px;
       }
     }
+    .nav nav a[aria-current="page"] {
+      color: var(--lime);
+    }
+
+    .nav nav a[aria-current="page"]::after {
+      content: "";
+      display: block;
+      height: 2px;
+      background: var(--lime);
+      margin-top: 5px;
+  }
   </style>
 </head>
 
@@ -205,12 +216,11 @@
       </button>
 
       <nav id="navigation" aria-label="Main navigation">
-        <a href="./">Home</a>
-        <a href="./#games">Our games</a>
-        <a href="./#studio">The studio</a>
-        <a href="./#services">Work with me <span aria-hidden="true">↗</span></a>
-      </nav>
-
+      <a href="#games">Our games</a>
+      <a href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+      <a href="#studio">The studio</a>
+      <a href="#services">Work with me <span aria-hidden="true">↗</span></a>
+    </nav>
     </div>
   </header>
 
