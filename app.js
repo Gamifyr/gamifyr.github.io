@@ -1,4 +1,5 @@
 (() => {
+  document.documentElement.classList.add('js');
   const menu = document.querySelector('.menu-toggle');
   const navigation = document.querySelector('#navigation');
   function closeMenu() {
@@ -15,8 +16,11 @@
   document.addEventListener('click', event => { if (!event.target.closest('.nav')) closeMenu(); });
   document.querySelector('#year').textContent = new Date().getFullYear();
 
+  window.matchMedia('(min-width: 761px)').addEventListener('change', closeMenu);
+
   const games = Array.isArray(window.GAMIFYR_GAMES) ? window.GAMIFYR_GAMES : [];
   const grid = document.querySelector('#games-grid');
+  if (!grid) return;
   const filters = document.querySelector('.filters');
   const search = document.querySelector('#game-search');
   let selected = 'All games';
