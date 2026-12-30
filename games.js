@@ -12,3 +12,4 @@ window.GAMIFYR_GAMES = [
   }
 ];
 
+
